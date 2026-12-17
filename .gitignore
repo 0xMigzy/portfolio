@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.env*
+.vercel/
+*.log
+.DS_Store
+test-results/
+playwright-report/
+public/robots.txt
+public/sitemap.xml
