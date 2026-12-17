@@ -21,7 +21,7 @@ export default function App({ Component, pageProps, router }: AppProps<{ index?:
   const home = router.pathname === '/';
   const title = project ? `${project.name} — ${profile.name}` : `${profile.name} — ${profile.title}`;
   const description = project?.subtitle ?? `${profile.headline} ${profile.introduction}`;
-  const path = project ? `/projects/${project.slug}` : '/';
+  const canonical = home || project ? new URL(project ? `/projects/${project.slug}` : '/', origin).href : undefined;
   const image = new URL(`/social/${project?.slug ?? 'home'}.png`, origin).href;
 
   return (
@@ -31,7 +31,8 @@ export default function App({ Component, pageProps, router }: AppProps<{ index?:
         <style>{`:root{--font-geist-sans:${geist.style.fontFamily}}`}</style>
         <meta name="description" content={description} />
         <meta name="author" content={profile.name} />
-        {home || project ? <link rel="canonical" href={new URL(path, origin).href} /> : <meta name="robots" content="noindex" />}
+        {canonical ? <link rel="canonical" href={canonical} /> : <meta name="robots" content="noindex" />}
+        {canonical && <meta property="og:url" content={canonical} />}
         <meta property="og:title" content={title} />
         <meta property="og:description" content={project?.subtitle ?? profile.headline} />
         <meta property="og:type" content={project ? 'article' : 'website'} />

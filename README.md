@@ -31,6 +31,6 @@ Measure performance against `npm start`, not the development server. The Pages R
 
 ## Deploy
 
-Import the repository into Vercel with its Next.js preset, or run `npm run build` followed by `npm start` on a Node.js host. Set `SITE_URL` to the public HTTPS origin before building for correct canonical URLs, social images, sitemap and robots.txt. It defaults to the production project URL on Vercel and `http://localhost:3000` locally. Rebuild when content or the public URL changes. Verify `/sitemap.xml`, `/robots.txt` and the share previews on the deployed host.
+Import the repository into Vercel with its Next.js preset, or run `npm run build` followed by `npm start` on a Node.js host. Canonical URLs, social previews, the sitemap and robots.txt use `https://maxwell-igbokwe.vercel.app` even on preview builds. To change the public domain, update `content/site.ts` and rebuild. Verify `/sitemap.xml`, `/robots.txt` and the share previews on the deployed host.
 
 Brand assets: [Pudgy Penguins via CoinGecko](https://assets.coingecko.com/coins/images/52622/large/PUDGY_PENGUINS_PENGU_PFP.png), [Simple Icons](https://simpleicons.org/) and [Cryptocurrency Icons](https://github.com/spothq/cryptocurrency-icons). Product names and marks belong to their respective owners.
