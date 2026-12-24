@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import { ArrowDown, Download, Mail, MapPin } from 'lucide-react';
 import { profile, contact, experience } from '@/content/profile';
-import { Brand, Penguin } from './identity';
+import { Brand, CompanyLogo } from './identity';
 
 export function Hero() {
   return (
@@ -11,7 +11,7 @@ export function Hero() {
         <p className="headline">{profile.headline}</p>
         <p className="intro">{profile.introduction}</p>
         <div className="hero-meta flex flex-wrap items-center">
-          <span className="inline-flex items-center gap-2"><Penguin size={23} /><span>Currently at <strong>{experience.company}</strong></span></span>
+          <span className="inline-flex items-center gap-2"><CompanyLogo size={23} /><span>Currently at <strong>{experience.company}</strong></span></span>
           <span className="separator" />
           <span className="inline-flex items-center gap-1.5"><MapPin size={16} />{profile.location}</span>
         </div>

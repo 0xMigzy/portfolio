@@ -5,7 +5,7 @@ export const profile = {
   headline: 'Blockchain engineer for trading and DeFi products.',
   introduction: 'I build the screen, the transaction and the data behind it.',
   about: [
-    'I’m a blockchain engineer based in London, currently working on Pudgy Terminal at Pudgy Penguins. I build trading interfaces, blockchain integrations and the backend systems that support them.',
+    'I’m a blockchain engineer based in London, currently working on a crypto trading platform at Decentral Hub. I build trading interfaces, blockchain integrations and the backend systems that support them.',
     'In my own projects, I’ve explored how to open both sides of a hedge together, trace a price through a job queue and measure liquidation risk from on-chain events.',
     'I’m interested in frontend and full-stack engineering roles across trading, DeFi, exchanges and fintech.',
   ],
@@ -24,12 +24,11 @@ export const contact: {
 };
 
 export const experience = {
-  company: 'Pudgy Penguins',
-  product: 'Pudgy Terminal',
+  company: 'Decentral Hub',
   role: profile.title,
   arrangement: 'Contract',
   start: 'October 2026',
-  summary: 'I build trading interfaces for spot and perpetual futures, from order tickets and live risk previews to position management, PnL and trade history.',
+  summary: 'I build trading interfaces for spot and perpetual futures on a crypto trading platform (unreleased, under NDA), from order tickets and live risk previews to position management, PnL and trade history.',
   contributions: [
     'Built React and TypeScript order tickets that update risk as traders change size and leverage. I managed state from the initial inputs through order review and the final result.',
     'Integrated trading APIs with spot and perpetual futures screens, including position controls and a per-token history of entries, exits and PnL.',

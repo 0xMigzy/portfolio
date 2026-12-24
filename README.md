@@ -33,4 +33,4 @@ Measure performance against `npm start`, not the development server. The Pages R
 
 Import the repository into Vercel with its Next.js preset, or run `npm run build` followed by `npm start` on a Node.js host. Canonical URLs, social previews, the sitemap and robots.txt use `https://maxwell-igbokwe.vercel.app` even on preview builds. To change the public domain, update `content/site.ts` and rebuild. Verify `/sitemap.xml`, `/robots.txt` and the share previews on the deployed host.
 
-Brand assets: [Pudgy Penguins via CoinGecko](https://assets.coingecko.com/coins/images/52622/large/PUDGY_PENGUINS_PENGU_PFP.png), [Simple Icons](https://simpleicons.org/) and [Cryptocurrency Icons](https://github.com/spothq/cryptocurrency-icons). Product names and marks belong to their respective owners.
+Brand assets: [Decentral Hub](https://www.decentralhub.co.uk/icon.svg), [Simple Icons](https://simpleicons.org/) and [Cryptocurrency Icons](https://github.com/spothq/cryptocurrency-icons). Product names and marks belong to their respective owners.

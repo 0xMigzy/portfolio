@@ -1,15 +1,15 @@
 import { ChevronDown } from 'lucide-react';
 import { experience as job } from '@/content/profile';
-import { Penguin, Tools } from './identity';
+import { CompanyLogo, Tools } from './identity';
 
 export function Experience() {
   return (
     <section id="experience" className="wrap section" aria-labelledby="experience-title">
       <h2 id="experience-title" className="section-title">Experience</h2>
       <article className="job">
-        <Penguin size={54} />
+        <CompanyLogo size={54} />
         <div className="job-title">
-          <h3>{job.company} <span>·</span> {job.product}</h3>
+          <h3>{job.company}</h3>
           <p>{job.role} <span>·</span> {job.arrangement}</p>
         </div>
         <div className="dates"><time dateTime="2026-10">{job.start}</time> <span>—</span> <span className="present">Present</span></div>

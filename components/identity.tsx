@@ -13,8 +13,8 @@ export function Brand({ name, size = 18 }: { name: string; size?: number }) {
   return <span aria-hidden="true" className="brand" style={{ width: size, height: size, maskImage: `url(/icons/${name}.svg)` }} />;
 }
 
-export function Penguin({ size }: { size: number }) {
-  return <Image alt="" src="/penguin.webp" width={size} height={size} loading="eager" unoptimized className="penguin" />;
+export function CompanyLogo({ size }: { size: number }) {
+  return <Image alt="Decentral Hub logo" src="/logos/decentral-hub.png" width={size} height={size} loading="eager" unoptimized className="company-logo" />;
 }
 
 export function Tools({ tools }: { tools: string[] }) {
